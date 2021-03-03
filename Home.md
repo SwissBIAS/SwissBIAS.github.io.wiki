@@ -1,5 +1,5 @@
-Welcome to the SwissBIAS.github.io wiki!
+### Welcome to the SwissBIAS.github.io wiki!
 
-Here, we collect information about how to contribute to the website, todo lists, etc.
-To a large extend, this wiki is meant to replace the README file, since it would otherwise get too large.
+_Here, we collect information about how to contribute to the [link](https://swissbias.github.io/), todo lists, etc._
+_To a large extend, this wiki is meant to replace the README file, since it would otherwise get too large._
 
