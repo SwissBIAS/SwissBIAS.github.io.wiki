@@ -22,4 +22,5 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 7. Add Twitter to front page (easy)
 8. **DONE** (Romain) Secure custom domain: [swissbias.ch](www.swissbias.ch) and [swissbias.org](www.swissbias.org)
 9. **DONE** (Romain) Link to swissbias.github.io from custom domains
-9. Figure out how to publish site directly to our custom domain(s)
+10. Figure out how to publish site directly to our custom domain(s)
+11. Fix search function (doesn't find anything on the site - I (Simon) had a similar problem with own site in the past)
