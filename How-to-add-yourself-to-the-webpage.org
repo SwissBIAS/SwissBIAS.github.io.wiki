@@ -1,0 +1,28 @@
+/Edited in org-mode/
+
+** Creating your personal page
+1. Take a look at some of the existing pages under "Members"
+2. On your own computer, using a text editor, create a file with your name and "md" extension, like this =donald.duck.md=
+3. Add whatever you want to share about yourself, in [[markdown][https://guides.github.com/features/mastering-markdown/]
+4. Make sure that you have the correct /front matter/ --- the heading, enclosed between two sets of three underscores
+4. If you have edit access to SwissBIAS's GitHub page, add your file to the =_members= folder
+5. If you do /not/ have edit access to SwissBIAS's GitHub page, make a pull request
+ 
+** Template 
+
+#+BEGIN_QUOTE
+---
+first_name: Simon F.
+last_name: Noerrelykke
+short_name: simon
+affiliation: ETH Zurich
+position: Image Analyst
+tags: [matlab, fiji]
+---
+
+Simon works at ETH Zurich.\\
+
+He heads [IDA](http://let-your-data-speak.com/) - the Image and Data Analysis group inside of ScopeM.
+
+#+END_QUOTE
+
