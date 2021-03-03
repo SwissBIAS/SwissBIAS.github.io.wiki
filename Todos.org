@@ -1,4 +1,8 @@
-## Jekyll based webpage using "minimal-mistakes" theme
+## Jekyll based webpage for SwissBIAS
+
+We are currently using the "minimal-mistakes" theme, but this can be changed if needed - just be aware that not all themes are compatible with GitHub generating the site.
+
+### All editors, please:
 
 1. Play with or create your own member file, as described in the README in GitHub
 2. When making suggestions or contributions: Be creative, but remember we don’t aim for the worlds’s best website, rather something that functions
@@ -14,3 +18,7 @@
 5. Add possibility for comments? (low priority)
 6. DONe Add email address info@swissbias.ch and make sure somebody reads it
 7. Add Twitter to front page (easy)
+8. DONE Secure URLs: swissbias.ch and swissbias.org
+
+* header
+** header
