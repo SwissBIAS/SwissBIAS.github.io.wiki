@@ -10,7 +10,7 @@
  
 ** Template 
 
-#+BEGIN_QUOTE
+#+BEGIN_SRC
 ---
 first_name: Simon F.
 last_name: Noerrelykke
@@ -24,5 +24,5 @@ Simon works at ETH Zurich.\\
 
 He heads [IDA](http://let-your-data-speak.com/) - the Image and Data Analysis group inside of ScopeM.
 
-#+END_QUOTE
+#+END_SRC
 
