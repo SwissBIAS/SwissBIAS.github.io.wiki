@@ -5,11 +5,12 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 ### All editors, please:
 
 1. Look at current site and make suggestions (here or google doc) re. overall layout
-1. Don’t add too many members yet, as the formatting of what info we request is expected to change
-1. Play with or create your own member file, as described in the README in GitHub
-2. When making suggestions or contributions: Be creative, but remember we don’t aim for the worlds’s best website, rather something that functions
-3. Play with the skins (value of minimal_mistakes_skin in _config.yml), or just look at screenshots in link below
-4. If curious, look at possible extra features (custom sidebars, TOCs, images, etc here: https://github.com/mmistakes/minimal-mistakes)
+2. Don’t add too many members yet, as the formatting of what info we request is expected to change
+3. Play with or create your own member file, as described in the README in GitHub
+4. When making suggestions or contributions: Be creative, but remember we don’t aim for the worlds’s best website, rather something that functions
+5. Play with the skins (value of minimal_mistakes_skin in _config.yml), or just look at screenshots in link below
+6. If curious, look at possible extra features (custom sidebars, TOCs, images, etc here: https://github.com/mmistakes/minimal-mistakes)
+7. Think about if GitHub issues is a better approach than todo lists in this wiki
 
 
 ### More technical todo list for Jekyll site
