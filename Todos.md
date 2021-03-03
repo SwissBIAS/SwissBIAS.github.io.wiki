@@ -18,5 +18,6 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 5. Add possibility for comments? (low priority)
 6. **DONE** Add email address info@swissbias.ch and make sure somebody reads it
 7. Add Twitter to front page (easy)
-8. **DONE** (Romain) Secure custom domain: swissbias.ch and swissbias.org
-9. Figure out how to publish site to our custom domains
+8. **DONE** (Romain) Secure custom domain: [swissbias.ch](www.swissbias.ch) and [swissbias.org](www.swissbias.org)
+9. **DONE** () Link to swissbias.github.io from custom domains
+9. Figure out how to publish site directly to our custom domain(s)
