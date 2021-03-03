@@ -12,13 +12,11 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 
 ### More technical todo list for Jekyll site
 1. Figure out how to generate overview of member-tags (currently only functional for blog-post tags)
-2. DONE (@Guillaume) Figure out how to remove “FEED” from footer
+2. **DONE** (@Guillaume) Figure out how to remove “FEED” from footer
 3. Add Google Analytics to site for tracking traffic ?
-4. DONE (@Guillaume)  Add search function (Google)
+4. **DONE** (@Guillaume)  Add search function (Google)
 5. Add possibility for comments? (low priority)
-6. DONe Add email address info@swissbias.ch and make sure somebody reads it
+6. **DONE** Add email address info@swissbias.ch and make sure somebody reads it
 7. Add Twitter to front page (easy)
-8. DONE Secure URLs: swissbias.ch and swissbias.org
-
-* header
-** header
+8. **DONE** (Romain) Secure custom domain: swissbias.ch and swissbias.org
+9. Figure out how to publish site to our custom domains
