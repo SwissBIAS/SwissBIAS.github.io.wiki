@@ -1,5 +1,3 @@
-# How to use Slack
-
 If you're not familiar with Slack we recommend you to have a look at this [quick start guide](https://www.youtube.com/watch?v=m2JuAa6-ors).
 
 # Recommendations:
