@@ -11,7 +11,7 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 5. Play with the skins (value of minimal_mistakes_skin in _config.yml), or just look at screenshots in link below
 6. If curious, look at possible extra features (custom sidebars, TOCs, images, etc here: https://github.com/mmistakes/minimal-mistakes)
 7. Think about if GitHub issues is a better approach than todo lists in this wiki
-
+8. Consider useful information for the right part of screen - currently kept empty except for on the home page
 
 ### More technical todo list for Jekyll site
 1. Figure out how to generate overview of member-tags (currently only functional for blog-post tags)
