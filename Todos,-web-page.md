@@ -18,7 +18,7 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 2. **DONE** (@Guillaume) Figure out how to remove “FEED” from footer
 3. **DONE** (Simon) Add Google Analytics to site for tracking traffic
 4. **DONE** (@Guillaume)  Add search function (Google)  
-    4.1 **DONE** (Simon) Changed to Lunr, since Google didn't return any results
+    4.1 **DONE** (Simon) Changed to Lunr, since Google didn't return any results. However, lunr only searches "posts" and "collections" (members are a collection). Frustration!
 5. Add possibility for comments? (low priority)
 6. **DONE** Add email address info@swissbias.ch and make sure somebody reads it
 7. Add Twitter to front page (easy)
