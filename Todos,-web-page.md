@@ -18,8 +18,8 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 2. **DONE** (@Guillaume) Figure out how to remove “FEED” from footer
 3. **DONE** (Simon) Add Google Analytics to site for tracking traffic
 4. **DONE** (@Guillaume)  Add search function (Google)  
-  4.1 **DONE** (Simon) Changed to Lunr, since Google didn't return any results
-  4.2 **DONE** (Simon) Changed back to Google since lunr only searches "posts" and "collections" (members are a collection). Still no results, likely due to it taking Google days/weeks to index a site (confirmed by [restricting an advanced Google search to the site](https://www.google.com/advanced_search?q=https://swissbias.github.io&hl=en&sxsrf=ALeKk00pHu_PrlEdeP7Fv0GUXUwyYsLVcQ:1614951269866), finding nothing)
+  4.1 **DONE** (Simon) Changed to Lunr, since Google didn't return any results  
+  4.2 **DONE** (Simon) Changed back to Google since lunr only searches "posts" and "collections" (members are a collection). Still no results, likely due to it taking Google days/weeks to index a site (confirmed by [restricting an advanced Google search to the site](https://www.google.com/advanced_search?q=welcome+site:https://swissbias.github.io&lr&hl=en&as_qdr=all&sxsrf=ALeKk00br1nAGIy5VXSInorB7TrXnmuuvA:1614951588810), finding nothing)
 5. Add possibility for comments? (low priority)
 6. **DONE** Add email address info@swissbias.ch and make sure somebody reads it
 7. Add Twitter to front page (easy)
