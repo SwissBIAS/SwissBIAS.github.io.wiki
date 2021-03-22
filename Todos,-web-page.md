@@ -26,5 +26,6 @@ We are currently using the "minimal-mistakes" theme, but this can be changed if 
 8. **DONE** (Romain) Secure custom domain: [swissbias.ch](www.swissbias.ch) and [swissbias.org](www.swissbias.org)
 9. **DONE** (Romain) Link to swissbias.github.io from custom domains
 10. Figure out how to publish site directly to our custom domain(s)
-11. Fix search function (doesn't find anything on the site - I (Simon) had a similar problem with own site in the past)
+11. **DONE** (Simon) Fix search function (doesn't find anything on the site - I (Simon) had a similar problem with own site in the past)  
+  11.1 Required the addition of an HTML tag from google to the head section of the landing page. Achieved by adding the tag to `_includes/head.hml`
 12. **Done** (Guillaume) Add calendar of events (monthly meetings! also training events?)
