@@ -13,17 +13,67 @@ Here is an example of the content of the file =simon.noerrelykke.md=
 #+BEGIN_SRC
 ---
 first_name: Simon F.
-last_name: Noerrelykke
+last_name: Nørrelykke
 short_name: simon
 affiliation: ETH Zurich
 position: Image Analyst
 tags: [matlab, fiji]
+homepage: https://norsimon.github.io/
 ---
 
-Simon works at ETH Zurich.\\
+Simon works at ETH Zurich where he heads [IDA](http://let-your-data-speak.com/) - the Image and Data Analysis group inside of [ScopeM](https://scopem.ethz.ch/).  
 
-He heads [IDA](http://let-your-data-speak.com/) - the Image and Data Analysis group inside of ScopeM.
+*Background*: Physics.  
+*Current interests*: Deep Learning applied to bioimage analysis.  
+
+*Areas of expertise*: Bioimage analysis, high-content screening analysis, time-series anaysis,  mathematical modeling of stochastic processes.  
+
+*Heavy user of*: [org-mode](https://orgmode.org/) in [Emacs](https://www.gnu.org/software/emacs/).  
+
+*BIA tools*: Fiji, CellProfiler, ilastik, Imaris, MATLAB, Python.
+
+For more information, please see [personal scientific homepage](https://norsimon.github.io/). 
 #+END_SRC
 
-** Creating a pull request
-TBD
+** About the front matter
+The frontmatter is the material at the beginning of the file, encapsulated between two sets of dashes "---" and "---". 
+It is typeset in ~yaml~ whereas the body is in markdown, though it will also understand HTML. 
+You don't need to know this, but now you do - this is simply how Jekyll works and it does give us some freedom and power in formatting the pages.
+
+The content of the front matter, for member pages, is a set of variable assignments, such as ~first_name: Simon F.~, a ~key/value~ pair in ~yaml~ lingo.
+The key's value can be accessed from other pages, e.g. when generating the overview page of all members sorted by affiliation -- done by two for-loops, one over ~affiliation~ the other over the names of members having that affiliation; that page is not hand-curated. 
+As a sidenote, the language used for looping, sorting, grouping etc is ~liquid~ and again you don't need to know this for editing the content of your own page.
+
+** Uploading your changes
+If you are an editor of the repository you can edit directly in the browser window or locally and then push your changes.
+
+Most members are not editors and must therefore make a so-called [[https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request][pull request]]: You push your changes to the relevant branch and one of the editor have to accept your contribution before it will appear in the published webpage. Creating a pull request only required read access to the repository.
+
+** About tags and categories
+In the front matter, we currently (as of [2021-05-04 Tue]) have two special variables named ~tags~ and ~categories~ (they have a special meaning in blog posts). 
+The idea is to use these, or other variables, to help identify areas of expertise and interest for members. 
+So, for example, if you wanted to know which of your colleagues are knowledgable about ~dask~ or ~qupath~ you would be able to filter for this with a click or two.
+
+/This functionality has not been implemented yet --- if you want to contribute, this could be it ;-)/
+
+** How many languages?
+About four. But often you only need to use one.
+The four languages you have to know a bit about in order to use [[https://jekyllrb.com][Jekyll]] are
+1. [[https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf][Markdown, Github flavour]]
+   + Lightweight markup language
+2. HTML
+   - Markup language
+3. [[https://docs.microsoft.com/en-us/powerapps/maker/portals/liquid/liquid-overview][Yaml]]
+   - "YAML Ain't Markup Language"
+   - Used for configuration files
+4. [[https://shopify.github.io/liquid/][Liquid]]
+   - Template engine/language
+   - [[https://docs.microsoft.com/en-us/powerapps/maker/portals/liquid/liquid-overview][More documentation]]
+
+If you are aestetically ambitious, you will also dig into CSS.
+And, of course, further below the hood, there is Ruby, Gherkin, shell-scripting, etc
+
+
+** Step-by-step example   
+TBD (different scenarios for local versus browser versions?)
+/Anyone who successfully updates their own page: please contribute a description of what you did./
