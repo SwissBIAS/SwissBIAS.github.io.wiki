@@ -36,8 +36,8 @@ For more information, please see [personal scientific homepage](https://norsimon
 #+END_SRC
 
 ** About the front matter
-The frontmatter is the material at the beginning of the file, encapsulated between two sets of dashes "---" and "---". 
-It is typeset in ~yaml~ whereas the body is in markdown, though it will also understand HTML. 
+The frontmatter is the material at the beginning of the file, encapsulated between two sets of dashes ~---~ and ~---~. 
+It is typeset in ~yaml~ whereas the body is in markdown, though it will also understand ~HTML~. 
 You don't need to know this, but now you do - this is simply how Jekyll works and it does give us some freedom and power in formatting the pages.
 
 The content of the front matter, for member pages, is a set of variable assignments, such as ~first_name: Simon F.~, a ~key/value~ pair in ~yaml~ lingo.
@@ -56,7 +56,7 @@ So, for example, if you wanted to know which of your colleagues are knowledgable
 
 /This functionality has not been implemented yet --- if you want to contribute, this could be it ;-)/
 
-** How many languages?
+** How many languages are used when editing a Jekyll webpage?
 About four. But often you only need to use one.
 The four languages you have to know a bit about in order to use [[https://jekyllrb.com][Jekyll]] are
 1. [[https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf][Markdown, Github flavour]]
