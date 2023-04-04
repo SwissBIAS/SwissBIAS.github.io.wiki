@@ -15,6 +15,7 @@ Here is an example of the content of the file =simon.noerrelykke.md=
 first_name: Simon F.
 last_name: Nørrelykke
 short_name: simon
+city: Zurich
 affiliation: ETH Zurich
 position: Image Analyst
 tags: [matlab, fiji]
@@ -46,9 +47,9 @@ As a sidenote, the language used for looping, sorting, grouping etc is ~liquid~ 
 
 *** the "city" attribute
 
-The city attribute is used to generate the map on the [[members page][https://swissbias.github.io/members/]]. The github.io pages do not support _plugins for security reasons and unfortunately generating the members map can therefore not not be implemented in a fully automatic way. So if a *new city* is defined in the frontmatter (new value for the attribute `city`), that has not been previously on the map, it has to be added by one of the two following ways:
-* Manually edit [[member-locations.js][https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js]] and add it to the hash
-* Execute the [[member-cities.rb][https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/_plugins/member-cities.rb]] in your local repository, check the output [[member-locations.js][https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js]] and then push your commits or create a pull request. 
+The city attribute is used to generate the map on the [[https://swissbias.github.io/members/][members page]]. The github.io pages do not support ~_plugins~ for security reasons and unfortunately generating the members map can therefore not not be implemented in a fully automatic way. So if a *new city* is defined in the frontmatter (new value for the attribute ~city~), that has not been previously on the map, it has to be added by ONE of the two following ways:
+- Manually edit [[https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js][member-locations.js]] and add it to the hash
+- Execute the [[https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/_plugins/member-cities.rb][member-cities.rb]] in your local repository, check the output [[https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js][member-locations.js]] and then push your commits or create a pull request. 
 
 ** Uploading your changes
 If you are an editor of the repository you can edit directly in the browser window or locally and then push your changes.
