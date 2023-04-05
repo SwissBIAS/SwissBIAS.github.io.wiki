@@ -1,4 +1,4 @@
-### Welcome to the SwissBIAS.github.io wiki!
+**Welcome to the SwissBIAS.github.io wiki!**
 
 Here, we collect information about *how to* contribute to the [SwissBIAS website](https://swissbias.github.io/), todo lists, etc.
 To a large extend, this wiki is meant to keep the `README.md` from getting overloaded.
