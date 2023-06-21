@@ -7,5 +7,5 @@ To edit this wiki locally (on your computer instead of in GitHub), follow [these
 > The wiki is not cloned together with the repository it is associated with but must be cloned separately.
 
 For contributions to the SwissBIAS webpage, like add your own member page, [how to contribute](https://github.com/SwissBIAS/SwissBIAS.github.io/wiki/How-to-contribute) is the place to start. For more things to do:
-* [Wesite todo list](https://github.com/SwissBIAS/SwissBIAS.github.io/wiki/Todos,-web-page)
+* [Website todo list](https://github.com/SwissBIAS/SwissBIAS.github.io/wiki/Todos,-web-page)
 * [Wiki pages todo list](https://github.com/SwissBIAS/SwissBIAS.github.io/wiki/Todos,-wiki-page)
