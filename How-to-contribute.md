@@ -63,6 +63,7 @@ To create a new member file, copy an existing file, rename as `[firstName].[last
 That is it!
 The new member will automatically be added to the list of all members and have their own page with the text they provided, e.g. `https://www.swissbias.ch/members/simon.noerrelykke`.
 
+> **Note:** Check the web inspectors console of the [member page](https://swissbias.github.io/members/), to see if there are problems with the member locations and the rendering of the map.
 
 ## About the front matter
 The frontmatter is the material at the beginning of the file, encapsulated between two sets of dashes `---` and `---`.
