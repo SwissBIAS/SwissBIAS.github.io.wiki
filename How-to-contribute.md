@@ -37,59 +37,59 @@ You can link to it from another page or add it to the navigation menu (be conser
 
 
 ## Adding a member page
-Each member have their own markdown file, stored in the `/_members` directory. It consists of a YAML [frontmatter](https://jekyllrb.com/docs/front-matter/) (between the triple-dashed lines) and document body written in Github flavored [markdown](https://guides.github.com/features/mastering-markdown/). Bellow is an example, from the file `simon.noerrelykke.md`:
+Each member has their own markdown file. Full members are stored in the `/_members` directory, while community members are stored in the `/_community` directory. It consists of a YAML [frontmatter](https://jekyllrb.com/docs/front-matter/) (between the triple-dashed lines) and document body written in Github flavored [markdown](https://guides.github.com/features/mastering-markdown/). Bellow is an example, from the file `john.smith.md`:
 
 ```markdown
 ---
-first_name: Simon F.
-last_name: Noerrelykke
-short_name: simon
+first_name: John
+last_name: Smith
+short_name: some optional nickname
 city: Zurich
 affiliation: ETH Zurich
 position: Image Analyst
-tags: [matlab, fiji]
+date: 2026-06-01
+tools: [ImageJ / Fiji, CellProfiler]
 ---
 
-Simon works at ETH Zurich.\\
-He heads [IDA](http://let-your-data-speak.com/) - the Image and Data Analysis group inside of ScopeM.
+{{ page.first_name }} is a fan of image analysis and works at ETH Zurich.
+
+**Background:**
+
+**Current interests:**
+
+**Favourite BIA tools:**
+
+**Languages:**
+- *Human*: English, German, Esperanto
+- *Computer*: Pascal and BASIC
+
+**Online presence:**
+- [GitHub](https://github.com/jsmith)
 ```
 
 To create a new member file, copy an existing file, rename as `[firstName].[lastName].md`, change all text that needs changing, and save it in `/_members` (commit it and create a pull request if necessary).
 
 > Front Matter conventions:
-> * The `city` attribute should only be used for Swiss cities and left empty otherwise. To add a new city not yet present on [the map](https://swissbias.github.io/members/), you also need to observe [this section](#the-city-attribute)
+> * The `city` attribute should only be used for Swiss cities and left empty otherwise. To add a new city not yet present on [the map](https://swissbias.ch/members/), you also need to observe [this section](#the-city-attribute)
 > * The `affiliation` attribute can hold only one institution/company. Use its main name and put the detailed description in the document body.
+> * Please remember to manually update the date when you edit.
+> * The `tools` section will allow other members to find you. Try to include all the tools where you have relevant expertise. Don't be afraid to include the more exotic ones, as they will help other members seek help! Please refer to [the tools](https://swissbias.ch/tools/) page for a list of tool names.
 
 That is it!
-The new member will automatically be added to the list of all members and have their own page with the text they provided, e.g. `https://www.swissbias.ch/members/simon.noerrelykke`.
-
-> **Note:** Check the web inspectors console of the [member page](https://swissbias.github.io/members/), to see if there are problems with the member locations and the rendering of the map.
+The new member will automatically be added to the list of all members and have their own page with the text they provided. Full Members are also listed by the tools they use in [the tools](https://swissbias.ch/tools/) page
 
 ## About the front matter
 The frontmatter is the material at the beginning of the file, encapsulated between two sets of dashes `---` and `---`.
 It is typeset in `yaml` whereas the body is in markdown, though it will also understand `HTML`.
 You don't need to know this, but now you do - this is simply how Jekyll works and it does give us some freedom and power in formatting the pages.
 
-The content of the front matter, for member pages, is a set of variable assignments, such as `first_name: Simon F.`, a `key/value` pair in `yaml` lingo.
+The content of the front matter, for member pages, is a set of variable assignments, such as `first_name: John`, a `key/value` pair in `yaml` lingo.
 The key's value can be accessed from other pages, e.g. when generating the overview page of all members sorted by affiliation - done by two for-loops, one over `affiliation` the other over the names of members having that affiliation; that page is not hand-curated.
 As a side-note, the language used for looping, sorting, grouping etc. is `liquid` and again you don't need to know this for editing the content of your own page.
 
 ### The `city` attribute
 
-The city attribute is used to generate the map on the [members page](https://swissbias.github.io/members/). The github.io pages do not support `_plugins` for security reasons and unfortunately generating the members map can therefore not not be implemented in a fully automatic way. So if a *new city* is defined in the frontmatter (new value for the attribute `city`), that has not been previously on the map, it has to be added by ONE of the two following ways:
-- Manually edit [member-locations.js](https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js) and add it to the hash
-- Execute the [member-cities.rb](https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/_plugins/member-cities.rb) in your local repository, check the output [member-locations.js](https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js) and then push your commits or create a pull request.
-
-
-### About tags and categories
-In the front matter, we currently (as of [2021-05-04 Tue]) have two special variables named `tags` and `categories` (they have a special meaning in blog posts).
-The idea is to use these, or other variables, to help identify areas of expertise and interest for members.
-So, for example, if you wanted to know which of your colleagues are knowledgable about `dask` or `qupath` you would be able to filter for this with a click or two.
-
->This functionality has not been implemented yet - if you want to contribute, this could be it :wink:
-
-
-
+The city attribute is used to generate the map on the [members page](https://swissbias.ch/members/). The github.io pages do not support `_plugins` for security reasons and unfortunately generating the members map can therefore not not be implemented in a fully automatic way. So if a *new city* is defined in the frontmatter (new value for the attribute `city`), that has not been previously on the map, it has to be added by manually editing [member-locations.js](https://github.com/SwissBIAS/SwissBIAS.github.io/blob/main/assets/js/leaflet/member-locations.js) and adding it to the hash.
 
 ## Navigation bars
 There are several possible navigation bars, read the documentation for whatever Jekyll theme we are using, e.g. [minimal-mistakes](https://github.com/mmistakes/minimal-mistakes).
