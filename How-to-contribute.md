@@ -71,9 +71,9 @@ To create a new member file, copy an existing file, rename as `[firstName].[last
 
 > Front Matter conventions:
 > * The `city` attribute should only be used for Swiss cities and left empty otherwise. To add a new city not yet present on [the map](https://swissbias.ch/members/), you also need to observe [this section](#the-city-attribute)
-> * The `affiliation` attribute can hold only one institution/company. Use its main name and put the detailed description in the document body.
-> * Please remember to manually update the date when you edit.
-> * The `tools` section will allow other members to find you. Try to include all the tools where you have relevant expertise. Don't be afraid to include the more exotic ones, as they will help other members seek help! Please refer to [the tools](https://swissbias.ch/tools/) page for a list of tool names.
+> * The `affiliation` attribute can hold only one institution/company. Use its main name and put the detailed description in the document body. Please refer to [the members](https://swissbias.ch/members/) page for a list of affiliations.
+> * Please remember to manually update the `date` when you edit.
+> * The `tools` section will allow other members find you. Try to include all the tools where you have relevant expertise. Don't be afraid to include the more exotic ones, as they will help other members seek help! Please refer to [the tools](https://swissbias.ch/tools/) page for a list of tool names (case sensitive).
 
 That is it!
 The new member will automatically be added to the list of all members and have their own page with the text they provided. Full Members are also listed by the tools they use in [the tools](https://swissbias.ch/tools/) page
